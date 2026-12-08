@@ -2,9 +2,12 @@ import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 
 // One joke line, spoken by a GPS unit to a driver who is completely lost.
 // The humour is the machine's calm, chirpy confidence colliding with a
-// cheerful admission that it has no idea either.
+// cheerful admission that it has no idea either. Second draft: "absolutely"
+// sharpens the confession, the em-dash gives the spoken line a beat to
+// breathe, and the closing "didn't you?" turns the confession into a wink
+// at the driver instead of a flat statement.
 const ENTRY =
-  "In 200 metres, turn left. I have no idea what is down there, but I said it with such confidence you almost believed me.";
+  "In 200 metres, turn left. I have absolutely no idea what is down there — but I said it so confidently you almost believed me, didn't you?";
 
 const MIN_CHARS = 1;
 const MAX_CHARS = 200;
